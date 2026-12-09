@@ -1,0 +1,101 @@
+
+.about-section {
+  padding: 100px 8%;
+  background: #F8F7F2;
+}
+
+.about-heading {
+  max-width: 750px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.about-label {
+  display: inline-block;
+  background: #F4EBC1;
+  color: #B8860B;
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+.about-heading h2 {
+  color: #0B2341;
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.about-heading h2 span {
+  color: #B8860B;
+}
+
+.about-heading p {
+  color: #64748B;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.about-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  padding: 35px 28px;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(11, 35, 65, 0.08);
+}
+
+.about-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F4EBC1;
+  color: #0B2341;
+  border-radius: 12px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.about-card h3 {
+  color: #0B2341;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.about-card p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 800px) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+
+  .about-heading h2 {
+    font-size: 32px;
+  }
+
+  .about-section {
+    padding: 70px 6%;
+  }
+}

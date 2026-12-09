@@ -1,0 +1,179 @@
+
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #07182D, #0B2341, #142F50);
+}
+
+.admin-login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 42px;
+  box-sizing: border-box;
+  background: #142F50;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 20px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.admin-login-brand {
+  color: #F4EBC1;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.admin-login-brand span {
+  color: #D4AF37;
+}
+
+.admin-login-icon {
+  width: 65px;
+  height: 65px;
+  margin: 30px auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.13);
+  border: 1px solid #D4AF37;
+  color: #D4AF37;
+  font-size: 30px;
+}
+
+.admin-login-card h1 {
+  color: #FFFFFF;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.admin-login-subtitle {
+  color: #C5D0DE;
+  margin-bottom: 30px;
+}
+
+.admin-form-group {
+  text-align: left;
+  margin-bottom: 22px;
+}
+
+.admin-form-group label {
+  display: block;
+  color: #F4EBC1;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.admin-form-group input {
+  width: 100%;
+  padding: 14px;
+  box-sizing: border-box;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 8px;
+  background: #0B2341;
+  color: #FFFFFF;
+  outline: none;
+}
+
+.admin-form-group input:focus {
+  border-color: #D4AF37;
+}
+
+.admin-form-group input::placeholder {
+  color: #8999AC;
+}
+
+.admin-login-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #D4AF37;
+  color: #0B2341;
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.admin-login-button:hover {
+  background: #F4EBC1;
+}
+
+.admin-login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-login-error {
+  padding: 12px;
+  margin-bottom: 15px;
+  background: rgba(220, 70, 70, 0.12);
+  border: 1px solid rgba(255, 100, 100, 0.4);
+  border-radius: 8px;
+  color: #FFB4B4;
+  font-size: 13px;
+  text-align: left;
+}
+
+.admin-login-footer {
+  color: #AAB8C8;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+@media (max-width: 500px) {
+  .admin-login-card {
+    padding: 28px 22px;
+  }
+}
+
+/* Login and Signup Tabs */
+
+.admin-auth-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 5px;
+  margin-bottom: 28px;
+  background: #0B2341;
+  border-radius: 9px;
+}
+
+.admin-auth-tabs button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #C5D0DE;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.admin-auth-tabs button.active {
+  background: #D4AF37;
+  color: #0B2341;
+}
+
+.admin-auth-tabs button:hover:not(.active) {
+  color: #F4EBC1;
+}
+
+.admin-login-success {
+  padding: 13px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(70, 190, 120, 0.4);
+  border-radius: 8px;
+  background: rgba(70, 190, 120, 0.12);
+  color: #A8E6BE;
+  font-size: 13px;
+  line-height: 1.6;
+}

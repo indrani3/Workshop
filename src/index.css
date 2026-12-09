@@ -1,0 +1,97 @@
+
+/* =================================
+   IIC-STCET WORKSHOP
+   GLOBAL DESIGN SYSTEM
+================================= */
+
+/* 1. Colour palette */
+
+:root {
+  --color-primary: #0B2341;
+  --color-secondary: #D4AF37;
+
+  --color-background: #FFFFFF;
+  --color-light-gold: #F4EBC1;
+  --color-text: #1F2937;
+  --color-muted: #64748B;
+
+  --color-border: #E5E7EB;
+
+  --font-primary: 'Segoe UI', Arial, sans-serif;
+
+  --shadow-card: 0 4px 15px rgba(11, 35, 65, 0.08);
+
+  /* Always use light theme */
+  color-scheme: light;
+}
+
+
+/* 2. Universal reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* 3. HTML settings */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* 4. Body styling */
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-background);
+  color: var(--color-text);
+
+  line-height: 1.6;
+  min-width: 320px;
+}
+
+
+/* 5. Root container */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+/* 6. Headings */
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-primary);
+  line-height: 1.2;
+}
+
+
+/* 7. Links */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* 8. Buttons */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+
+/* 9. Images */
+
+img {
+  max-width: 100%;
+  display: block;
+}

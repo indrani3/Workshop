@@ -1,0 +1,102 @@
+
+/* NAVIGATION BAR */
+
+.navbar {
+  width: 100%;
+  min-height: 85px;
+  padding: 15px 6%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+
+/* LOGO */
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #0B2341;
+  color: #FFFFFF;
+
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+.navbar-logo h2 {
+  font-size: 19px;
+  color: #0B2341;
+}
+
+.navbar-logo p {
+  font-size: 11px;
+  color: #64748B;
+}
+
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #1F2937;
+  font-size: 14px;
+  font-weight: 500;
+
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #D4AF37;
+}
+
+
+/* ADMIN LOGIN BUTTON */
+
+.nav-admin-login {
+  background-color: #0B2341;
+  color: #FFFFFF;
+
+  padding: 12px 22px;
+  border-radius: 6px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: background-color 0.3s ease;
+}
+
+.nav-admin-login:hover {
+  background-color: #D4AF37;
+  color: #0B2341;
+}
+/* PUBLIC LEADERBOARD NAVIGATION */
+
+.nav-leaderboard {
+  color: #b8860b;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.nav-leaderboard:hover {
+  color: #d4af37;
+}

@@ -1,0 +1,99 @@
+
+.guidelines-section {
+  padding: 90px 8%;
+  background: #F8F7F2;
+}
+
+.guidelines-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.guidelines-label {
+  display: inline-block;
+  color: #B8860B;
+  background: #F4EBC1;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.guidelines-heading h2 {
+  color: #0B2341;
+  font-size: 38px;
+  margin-bottom: 16px;
+}
+
+.guidelines-heading h2 span {
+  color: #B8860B;
+}
+
+.guidelines-heading p {
+  color: #64748B;
+  line-height: 1.8;
+}
+
+.guidelines-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.guideline-card {
+  background: #FFFFFF;
+  padding: 30px;
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.guideline-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(11, 35, 65, 0.09);
+}
+
+.guideline-number {
+  display: block;
+  color: #B8860B;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.guideline-card h3 {
+  color: #0B2341;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.guideline-card p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .guidelines-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .guidelines-section {
+    padding: 65px 6%;
+  }
+
+  .guidelines-heading h2 {
+    font-size: 30px;
+  }
+
+  .guidelines-content {
+    grid-template-columns: 1fr;
+  }
+}
