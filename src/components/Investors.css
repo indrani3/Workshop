@@ -264,3 +264,7 @@
     font-size: 20px;
   }
 }
+.investor-section {
+  background: red !important;
+  padding: 90px 6% !important;
+}
