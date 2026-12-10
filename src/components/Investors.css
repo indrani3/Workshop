@@ -1,75 +1,88 @@
 
-/* =========================================
+/* ==================================================
    IIC-STCET INVESTOR PORTAL
-========================================= */
+   Original Navy & Gold Theme
+================================================== */
 
 .investor-section {
-  display: block;
-  width: 100%;
-  padding: 90px 6%;
-  background: #F8F7F2 !important;
-  box-sizing: border-box;
+  display: block !important;
   position: relative;
+  width: 100% !important;
+  min-height: auto;
+  padding: 90px 6% !important;
+  margin: 0;
+  background: #F8F7F2 !important;
+  box-sizing: border-box !important;
+  overflow: visible;
+  font-family: inherit;
+  text-align: initial;
 }
 
 .investor-section *,
 .investor-section *::before,
 .investor-section *::after {
-  box-sizing: border-box;
+  box-sizing: border-box !important;
 }
 
-.investor-container {
+.investor-section .investor-container {
+  display: block;
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
 }
 
-/* =========================================
+/* ==================================================
    SECTION HEADING
-========================================= */
+================================================== */
 
 .investor-section .investor-heading {
   display: block;
   width: 100%;
   max-width: 680px;
   margin: 0 auto 42px;
-  text-align: center;
+  text-align: center !important;
 }
 
 .investor-section .investor-label {
   display: inline-block;
   padding: 9px 20px;
-  margin-bottom: 18px;
+  margin: 0 0 18px;
   border-radius: 30px;
   background: #F4EBC1;
   color: #B8860B;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 1.2px;
+  line-height: 1.5;
 }
 
 .investor-section .investor-heading h2 {
-  margin: 0 0 15px;
-  color: #0B2341;
-  font-size: 38px;
-  font-weight: 750;
-  line-height: 1.25;
+  display: block;
+  margin: 0 0 15px !important;
+  padding: 0;
+  color: #0B2341 !important;
+  font-size: 38px !important;
+  font-weight: 750 !important;
+  line-height: 1.25 !important;
+  text-align: center;
 }
 
 .investor-section .investor-heading h2 span {
-  color: #B8860B;
+  color: #B8860B !important;
 }
 
 .investor-section .investor-heading p {
-  margin: 0;
-  color: #64748B;
-  font-size: 16px;
-  line-height: 1.7;
+  margin: 0 !important;
+  color: #64748B !important;
+  font-size: 16px !important;
+  font-weight: 400;
+  line-height: 1.7 !important;
+  text-align: center;
 }
 
-/* =========================================
+/* ==================================================
    INVESTOR CARD
-========================================= */
+================================================== */
 
 .investor-section .investor-card {
   display: block;
@@ -77,18 +90,20 @@
   max-width: 560px;
   margin: 0 auto;
   padding: 35px 38px;
-  background: #FFFFFF;
+  background: #FFFFFF !important;
   border: 1px solid #E5E7EB;
   border-radius: 16px;
   box-shadow: 0 12px 35px rgba(11, 35, 65, 0.08);
 }
 
-/* =========================================
+/* ==================================================
    ACCOUNT TABS
-========================================= */
+================================================== */
 
 .investor-section .investor-tabs {
-  display: flex;
+  display: flex !important;
+  flex-direction: row;
+  align-items: stretch;
   width: 100%;
   gap: 8px;
   padding: 5px;
@@ -98,9 +113,12 @@
 }
 
 .investor-section .investor-tabs button {
+  display: block;
   flex: 1;
+  width: auto;
   min-width: 0;
   padding: 12px;
+  margin: 0;
   border: none;
   border-radius: 7px;
   background: transparent;
@@ -108,13 +126,14 @@
   font-family: inherit;
   font-size: 14px;
   font-weight: 600;
+  line-height: 1.4;
   cursor: pointer;
   transition: all 0.25s ease;
 }
 
 .investor-section .investor-tabs button.active {
-  background: #0B2341;
-  color: #FFFFFF;
+  background: #0B2341 !important;
+  color: #FFFFFF !important;
   box-shadow: 0 3px 8px rgba(11, 35, 65, 0.15);
 }
 
@@ -123,104 +142,121 @@
   color: #0B2341;
 }
 
-/* =========================================
-   FORM CONTENT
-========================================= */
+/* ==================================================
+   FORM CONTENT HEADING
+================================================== */
 
 .investor-section .investor-form-content {
+  display: block;
   width: 100%;
-  padding-top: 0;
+  padding: 0;
   text-align: center;
 }
 
 .investor-section .investor-form-content h3 {
-  margin: 0 0 9px;
-  color: #0B2341;
-  font-size: 23px;
-  font-weight: 700;
+  margin: 0 0 9px !important;
+  color: #0B2341 !important;
+  font-size: 23px !important;
+  font-weight: 700 !important;
   line-height: 1.35;
+  text-align: center;
 }
 
 .investor-section .investor-form-content > p {
-  margin: 0;
-  color: #64748B;
-  font-size: 14px;
+  margin: 0 !important;
+  color: #64748B !important;
+  font-size: 14px !important;
+  font-weight: 400;
   line-height: 1.6;
+  text-align: center;
 }
 
-/* =========================================
-   INVESTOR FORMS
-========================================= */
+/* ==================================================
+   REGISTRATION AND LOGIN FORMS
+================================================== */
 
 .investor-section .investor-form {
   display: block;
   width: 100%;
-  margin-top: 27px;
+  margin: 27px 0 0;
+  padding: 0;
   text-align: left;
 }
 
 .investor-section .investor-form .form-group {
   display: block;
   width: 100%;
-  margin-bottom: 19px;
+  margin: 0 0 19px;
+  padding: 0;
 }
 
 .investor-section .investor-form .form-group label {
-  display: block;
-  margin-bottom: 8px;
-  color: #0B2341;
-  font-size: 13px;
-  font-weight: 650;
+  display: block !important;
+  width: 100%;
+  margin: 0 0 8px !important;
+  color: #0B2341 !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  line-height: 1.5;
 }
 
 .investor-section .investor-form .form-group input {
-  display: block;
-  width: 100%;
-  height: 46px;
-  padding: 0 14px;
-  border: 1px solid #D8DEE6;
-  border-radius: 7px;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100%;
+  height: 46px !important;
+  min-height: 46px;
+  padding: 0 14px !important;
+  margin: 0;
+  border: 1px solid #D8DEE6 !important;
+  border-radius: 7px !important;
   outline: none;
-  background: #FFFFFF;
-  color: #1F2937;
+  background: #FFFFFF !important;
+  color: #1F2937 !important;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 14px !important;
+  font-weight: 400;
+  line-height: normal;
+  box-shadow: none;
   transition: border-color 0.25s, box-shadow 0.25s;
 }
 
 .investor-section .investor-form .form-group input::placeholder {
-  color: #9CA3AF;
+  color: #9CA3AF !important;
+  opacity: 1;
 }
 
 .investor-section .investor-form .form-group input:focus {
-  border-color: #B8860B;
-  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.13);
+  border-color: #B8860B !important;
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.13) !important;
 }
 
-/* =========================================
+/* ==================================================
    SUBMIT BUTTON
-========================================= */
+================================================== */
 
 .investor-section .investor-submit {
-  display: block;
-  width: 100%;
+  display: block !important;
+  width: 100% !important;
   min-height: 48px;
-  margin-top: 8px;
+  margin: 8px 0 0;
   padding: 13px 18px;
-  border: none;
-  border-radius: 7px;
-  background: #0B2341;
-  color: #FFFFFF;
+  border: none !important;
+  border-radius: 7px !important;
+  background: #0B2341 !important;
+  color: #FFFFFF !important;
   font-family: inherit;
-  font-size: 15px;
-  font-weight: 650;
+  font-size: 15px !important;
+  font-weight: 650 !important;
+  line-height: 1.4;
+  text-align: center;
   cursor: pointer;
   transition: all 0.25s ease;
 }
 
 .investor-section .investor-submit:hover {
-  background: #D4AF37;
-  color: #0B2341;
+  background: #D4AF37 !important;
+  color: #0B2341 !important;
   transform: translateY(-1px);
 }
 
@@ -230,53 +266,80 @@
   transform: none;
 }
 
-/* =========================================
-   FEEDBACK MESSAGES
-========================================= */
+/* ==================================================
+   ERROR AND SUCCESS MESSAGES
+================================================== */
 
 .investor-section .form-error,
 .investor-section .form-success {
+  display: block;
+  width: 100%;
   margin: 0 0 15px;
   padding: 11px 13px;
   border-radius: 6px;
   font-size: 13px;
   line-height: 1.5;
+  text-align: left;
 }
 
 .investor-section .form-error {
   background: #FEF2F2;
-  color: #B91C1C;
+  color: #B91C1C !important;
   border: 1px solid #FECACA;
 }
 
 .investor-section .form-success {
   background: #F0FDF4;
-  color: #15803D;
+  color: #15803D !important;
   border: 1px solid #BBF7D0;
 }
 
-/* =========================================
+/* ==================================================
    RESPONSIVE DESIGN
-========================================= */
+================================================== */
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .investor-section {
-    padding: 65px 5%;
+    padding: 70px 5% !important;
   }
 
   .investor-section .investor-heading h2 {
-    font-size: 29px;
+    font-size: 32px !important;
+  }
+
+  .investor-section .investor-card {
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 600px) {
+  .investor-section {
+    padding: 60px 5% !important;
+  }
+
+  .investor-section .investor-heading {
+    margin-bottom: 32px;
+  }
+
+  .investor-section .investor-heading h2 {
+    font-size: 29px !important;
   }
 
   .investor-section .investor-heading p {
-    font-size: 14px;
+    font-size: 14px !important;
   }
 
   .investor-section .investor-card {
     padding: 25px 20px;
+    border-radius: 12px;
   }
 
   .investor-section .investor-form-content h3 {
-    font-size: 20px;
+    font-size: 20px !important;
+  }
+
+  .investor-section .investor-tabs button {
+    padding: 11px 8px;
+    font-size: 13px;
   }
 }
