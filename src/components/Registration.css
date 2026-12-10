@@ -194,7 +194,81 @@
   .registration-form-content > h3 {
     font-size: 20px;
   }
+/* Custom Category Modal */
 
+.category-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+.category-modal {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+.category-modal h3 {
+  margin-bottom: 10px;
+  color: #0B2341;
+}
+
+.category-modal p {
+  margin-bottom: 20px;
+  color: #666666;
+}
+
+.category-modal input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cccccc;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+}
+
+.category-modal input:focus {
+  border-color: #D4AF37;
+}
+
+.category-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.category-modal-actions button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.category-modal-actions button:first-child {
+  background: #eeeeee;
+  color: #333333;
+}
+
+.category-modal-actions button:last-child {
+  background: #D4AF37;
+  color: #0B2341;
+}
+
+.selected-custom-category {
+  margin-top: 10px;
+  color: #0B2341;
+  font-size: 14px;
+}
   .member-group {
     padding: 15px;
   }
