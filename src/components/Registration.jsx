@@ -12,6 +12,8 @@ function Registration() {
   const [submitting, setSubmitting] = useState(false);
 const [selectedCategory, setSelectedCategory] = useState('');
 const [customCategory, setCustomCategory] = useState('');
+  const [showCategoryDialog, setShowCategoryDialog] = useState(false);
+const [categoryDraft, setCategoryDraft] = useState('');
   // LOAD CATEGORIES
   useEffect(() => {
     const loadCategories = async () => {
@@ -155,31 +157,55 @@ if (isOthersCategory && !finalCustomCategory) {
               </div>
 
               <div className="form-group">
-                <label htmlFor="category">Startup Category</label>
-                <select
-                  id="category"
-                  name="category"
-                  defaultValue=""
-                  required
-                  disabled={
-                    categoriesLoading || categories.length === 0
-                  }
-                >
-                  <option value="" disabled>
-                    {categoriesLoading
-                      ? 'Loading categories...'
-                      : categories.length === 0
-                        ? 'Categories coming soon'
-                        : 'Select your startup category'}
-                  </option>
+  <label htmlFor="category">Startup Category</label>
 
-                  {categories.map((category) => (
-                    <option key={category.id} value={category.id}>
-                      {category.name}
-                    </option>
-                  ))}
-                </select>
-              </div>
+  <select
+    id="category"
+    name="category"
+    value={selectedCategory}
+    onChange={(event) => {
+      const newCategoryId = event.target.value;
+      setSelectedCategory(newCategoryId);
+
+      const selected = categories.find(
+        (category) => category.id === newCategoryId
+      );
+
+      if (selected?.name === 'Others') {
+        setCategoryDraft(customCategory);
+        setShowCategoryDialog(true);
+      } else {
+        setCustomCategory('');
+        setCategoryDraft('');
+        setShowCategoryDialog(false);
+      }
+    }}
+    required
+    disabled={categoriesLoading || categories.length === 0}
+  >
+    <option value="" disabled>
+      {categoriesLoading
+        ? 'Loading categories...'
+        : categories.length === 0
+          ? 'Categories coming soon'
+          : 'Select your startup category'}
+    </option>
+
+    {categories.map((category) => (
+      <option key={category.id} value={category.id}>
+        {category.name}
+      </option>
+    ))}
+  </select>
+
+  {categories.find(
+    (category) => category.id === selectedCategory
+  )?.name === 'Others' && customCategory && (
+    <p className="selected-custom-category">
+      Your category: <strong>{customCategory}</strong>
+    </p>
+  )}
+</div>
 
               <h3 className="form-subheading">
                 Team Member Details
@@ -245,6 +271,62 @@ if (isOthersCategory && !finalCustomCategory) {
                   ? 'Submitting Registration...'
                   : 'Submit Registration'}
               </button>
+              {showCategoryDialog && (
+  <div className="category-modal-overlay">
+    <div
+      className="category-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="category-modal-title"
+    >
+      <h3 id="category-modal-title">
+        Enter Your Startup Category
+      </h3>
+
+      <p>
+        Tell us which category best describes your startup idea.
+      </p>
+
+      <input
+        type="text"
+        placeholder="e.g. AI-powered Agriculture"
+        value={categoryDraft}
+        maxLength={100}
+        autoFocus
+        onChange={(event) => setCategoryDraft(event.target.value)}
+      />
+
+      <div className="category-modal-actions">
+        <button
+          type="button"
+          onClick={() => {
+            setShowCategoryDialog(false);
+            setSelectedCategory('');
+            setCategoryDraft('');
+            setCustomCategory('');
+          }}
+        >
+          Cancel
+        </button>
+
+        <button
+          type="button"
+          onClick={() => {
+            if (!categoryDraft.trim()) {
+              alert('Please enter your startup category.');
+              return;
+            }
+
+            setCustomCategory(categoryDraft.trim());
+            setShowCategoryDialog(false);
+          }}
+        >
+          Save Category
+        </button>
+      </div>
+    </div>
+  </div>
+)}
             </form>
           </div>
         </div>
