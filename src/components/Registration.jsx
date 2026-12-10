@@ -10,7 +10,8 @@ function Registration() {
   const [categories, setCategories] = useState([]);
   const [categoriesLoading, setCategoriesLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
-
+const [selectedCategory, setSelectedCategory] = useState('');
+const [customCategory, setCustomCategory] = useState('');
   // LOAD CATEGORIES
   useEffect(() => {
     const loadCategories = async () => {
@@ -60,16 +61,29 @@ function Registration() {
     }));
 
     const registeredTeamName = formData.get('teamName').trim();
-    const categoryId = formData.get('category');
+const categoryId = formData.get('category');
+const finalCustomCategory = customCategory.trim();
+
+const selectedCategoryData = categories.find(
+  (category) => category.id === categoryId
+);
+
+const isOthersCategory = selectedCategoryData?.name === 'Others';
+
+if (isOthersCategory && !finalCustomCategory) {
+  alert('Please enter your startup category.');
+  return;
+}
 
     try {
       setSubmitting(true);
 
-      const { data, error } = await supabase.rpc('register_team', {
-        p_team_name: registeredTeamName,
-        p_category_id: categoryId,
-        p_members: members
-      });
+     const { data, error } = await supabase.rpc('register_team', {
+  p_team_name: registeredTeamName,
+  p_category_id: categoryId,
+  p_members: members,
+  p_custom_category: isOthersCategory ? finalCustomCategory : null
+});
 
       if (error) {
         console.error('Registration error:', error);
