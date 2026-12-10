@@ -196,6 +196,9 @@
   }
 /* Custom Category Modal */
 
+
+/* Custom Category Modal */
+
 .category-modal-overlay {
   position: fixed;
   inset: 0;
@@ -268,8 +271,4 @@
   margin-top: 10px;
   color: #0B2341;
   font-size: 14px;
-}
-  .member-group {
-    padding: 15px;
-  }
 }
